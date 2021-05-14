@@ -1,0 +1,33 @@
+KeyCode - numéro des touches clavier
+
+[[https://github.com/msnbrest/astuces/blob/main/clavier%20key%20%2B%20touches.png]]
+
+Cette image me permet (depuis environ 12ans) de reconnaitre le code d'une touche.
+Image totalement artisanale comme nous pouvons le constater, il faudrait que je la fasse en dark mode..
+
+-
+
+Très pratique par exemple, en JavaScript :
+
+nous avons un element HTML
+qui va pouvoir recevoir des infos d'une touche clavier relachée.
+genre : <code>window</code>, <code>body</code>, <code>textarea</code>... ou simplement <code>input</code>.
+on y ajoute un trigger -> <code>onkeyup="kd(event)"</code>
+puis on créé une fonction <code>kd</code> qui reçoit les infos qu'on appelera <code>zinfos</code>.
+
+ce qui donne au final pour la partie HTML :
+
+<pre><code><input onkeyup="kd(event)"></code></pre>
+
+et pour la partie javascript :
+<pre><code>let kd = ( zinfos ) => {
+  alert(zinfos.keyCode);
+};</code></pre>
+
+Ce script tout moche vous permet de voir une alert (cadre qui pop à l'écran) contenant le code de la touche enfoncée.
+
+-
+
+En général, la touche Entrée (13) m'est très utile pour savoir quand il faut envoyer une recherche depuis les infos d'une input par exemple.
+
+Si vous avez des questions, essayez de me les envoyer j'aimerai y répondre pour améliorer ce tuto :)
