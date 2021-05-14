@@ -12,9 +12,8 @@ Je partage pour commencer, plein de bazar qui me semble intéressant à avoir
 pour ceux qui, comme moi, font souvent leurs fonctions de zéro.
 </pre>
 
-J'ai souvent récupéré du code source, mais rarement partagé, je vais commencer par ceci :
-
-<a href="https://github.com/msnbrest/astuces/wiki/Les-touches-du-clavier---image-et-JS">Les touches du clavier - image et code JS</a>
+J'ai souvent récupéré du code source, mais rarement partagé..
+(le menu à droite vous permet de faire une recherche)
 
 merci internet,
 bonne lecture.
