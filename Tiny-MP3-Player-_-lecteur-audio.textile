@@ -1,6 +1,6 @@
 Créer un mini audio en javascript :
 
-<pre><code>var myaudio = document.createElement('audio');
+<pre><code>let myaudio = document.createElement('audio');
 myaudio.src='URL.MP3';
 myaudio.pause();
 myaudio.currentTime=0;
