@@ -2,22 +2,22 @@
 
 <pre>
 Section : je raconte ma vie
-Passionné depuis toujours, je m'amuse à souvent partir de zero, from scratch :sunglasses: 
-Il n'y a donc rien de très avancé, mais tout est très modifiable,
-on optimise ce que l'on veut petit à petit.
+J'ai souvent récupéré du code source, mais rarement partagé..
+
+merci internet.
+
+Passionné depuis toujours, je m'amuse à souvent partir de zero, from scratch.
+j'optimise le code petit à petit, surtout ceux que j'utilise souvent.
 
 Récemment, je me suis amusé à refaire un générateur de labyrinthe,
 un resolveur de sudoku, base 2D/3D canvas pour des mini jeux vidéos..
-Je partage pour commencer, plein de bazar qui me semble intéressant à avoir
-pour ceux qui, comme moi, font souvent leurs fonctions de zéro.
+
+Je partage pour commencer, plein de bazar qui me semble intéressant à avoir.
+
 </pre>
 
-J'ai souvent récupéré du code source, mais rarement partagé..
 (le menu à droite vous permet de faire une recherche)
 
-merci internet,
-bonne lecture.
+Et à bientôt
 
-Et à bientôt par discord?
-
-2021-05-14
+2021-05-15
