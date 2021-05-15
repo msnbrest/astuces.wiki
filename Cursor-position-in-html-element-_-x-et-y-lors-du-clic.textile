@@ -1,0 +1,12 @@
+Avoir la position x et y du curseur, lors du clic sur un élement HTML :
+
+(HTML)
+
+<pre><code><div onclick="point_it(event);"></div></code></pre>
+
+(JS)
+
+<pre><code>point_it=(event)=>{
+    pos_x = event.offsetX?(event.offsetX):event.pageX-document.getElementById("universe").offsetLeft;
+    pos_y = event.offsetY?(event.offsetY):event.pageY-document.getElementById("universe").offsetTop;
+}</code></pre>
