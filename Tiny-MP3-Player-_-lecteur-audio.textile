@@ -23,7 +23,9 @@ Vous avez juste besoin d'une div <code>sound</code>
 
 ***
 
-<pre><code>// si vous avez un tableau d'elements audio nommé 'sons' (tuto à améliorer)
+Gestion, si vous avez un tableau d'elements audio nommé 'sons' (tuto à améliorer)
+
+<pre><code>
 // lire une musique
 fplay = (a, c, p = 0) => { c = c == null ? 0 : c, sons[a].loop = c, sons[a].ended ? 0 : sons[a].pause(), fsetp(a, p), sons[a].play() },
 
@@ -40,6 +42,8 @@ fsetp = (a, b) => {
 fdispo = (a) => { return sons[a].ended || sons[a].paused },</code></pre>
 
 ***
+
+Préload des fichiers, exemple ici des Audio :
 
 <pre><code>f_add_son = (titr) => {
 	let t = sons.length;
