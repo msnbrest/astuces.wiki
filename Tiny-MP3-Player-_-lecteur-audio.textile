@@ -1,0 +1,11 @@
+<pre><code>// créer un mini audio en javascript :
+var myaudio = document.createElement('audio');
+myaudio.src='URL.MP3';
+myaudio.pause();
+myaudio.currentTime=0;
+
+// lancer la lecture
+myaudio.play();
+
+// on peut aussi voir la durée actuellement en mémoire
+myaudio.buffered.end(0)</code></pre>
