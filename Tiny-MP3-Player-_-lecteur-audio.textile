@@ -23,7 +23,37 @@ Vous avez juste besoin d'une div <code>sound</code>
 
 ***
 
-Gestion, si vous avez un tableau d'elements audio nommé 'sons' (tuto à améliorer)
+Préload des fichiers, exemple ici des Audio :
+
+Il vous faut un tableau de 'sons' :
+
+<pre><code>let sons = [0, 0];</code></pre>
+
+Ainsi qu'une belle fonction de préload :
+
+<pre><code>f_add_son = (titr) => {
+	let t = sons.length;
+	sons[t] = new Audio();
+	sons[t].src = titr;
+	sons[t].onloadeddata = () => {
+		sons[1]++;
+		sons[1] >= sons[0] ? lancement_du_jeu() : 0
+	};
+	sons[0]++
+},*/
+
+</code></pre>
+
+votre fonction init appele la fonction d'ajout :
+
+<pre><code>f_add_son("prout.ogg");</code></pre>
+
+le chargement se fera...
+puis votre fonction <code>lancement_du_jeu</code> se lancera dès le chargement terminé
+
+***
+
+Et si vous voulez gérer vos sons (tuto à améliorer) :
 
 <pre><code>
 // lire une musique
@@ -40,25 +70,3 @@ fsetp = (a, b) => {
 
 // voir si pas play
 fdispo = (a) => { return sons[a].ended || sons[a].paused },</code></pre>
-
-***
-
-Préload des fichiers, exemple ici des Audio :
-
-<pre><code>f_add_son = (titr) => {
-	let t = sons.length;
-	sons[t] = new Audio();
-	sons[t].src = titr;
-	sons[t].onloadeddata = () => {
-		sons[1]++;
-		sons[1] >= sons[0] ? lancement_du_jeu() : 0
-	};
-	sons[0]++
-},*/
-
-</code></pre>
-
-votre fonction init devra envoyer des infos, exemple :
-<pre><code>f_add_son("prout.ogg");</code></pre>
-le chargement se fera...
-puis votre fonction <code>lancement_du_jeu</code> se lancera dès le chargement terminé
