@@ -4,8 +4,16 @@ myaudio.src='URL.MP3';
 myaudio.pause();
 myaudio.currentTime=0;
 
-// lancer la lecture
+// lancer la lecture via un bouton par exemple
 myaudio.play();
 
 // on peut aussi voir la durée actuellement en mémoire
 myaudio.buffered.end(0)</code></pre>
+
+
+
+Sinon vous avez cette methode ultra rapide en HTML, mais tellement crade :
+
+<pre><code>document.getElementById('sound').innerHTML = "<audio autoplay='autoplay'><source src='http://polariton.ad-l.ink/download/action/8bx2cmRy5/mp3'/></audio>";</code></pre>
+
+Vous avez juste besoin d'une div "sound"
