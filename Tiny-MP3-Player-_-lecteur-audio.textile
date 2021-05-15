@@ -31,7 +31,7 @@ Il vous faut un tableau de 'sons' :
 
 Ainsi qu'une belle fonction de préload :
 
-<pre><code>f_add_son = (titr) => {
+<pre><code>let f_add_son = (titr) => {
 	let t = sons.length;
 	sons[t] = new Audio();
 	sons[t].src = titr;
@@ -40,7 +40,7 @@ Ainsi qu'une belle fonction de préload :
 		sons[1] >= sons[0] ? lancement_du_jeu() : 0
 	};
 	sons[0]++
-},*/
+};*/
 
 </code></pre>
 
@@ -57,16 +57,16 @@ Et si vous voulez gérer vos sons (tuto à améliorer) :
 
 <pre><code>
 // lire une musique
-fplay = (a, c, p = 0) => { c = c == null ? 0 : c, sons[a].loop = c, sons[a].ended ? 0 : sons[a].pause(), fsetp(a, p), sons[a].play() },
+let fplay = (a, c, p = 0) => { c = c == null ? 0 : c, sons[a].loop = c, sons[a].ended ? 0 : sons[a].pause(), fsetp(a, p), sons[a].play() };
 
 // pause
-fpaus = (a) => { sons[a].pause() },
+let fpaus = (a) => { sons[a].pause() };
 
 // modif position
-fsetp = (a, b) => {
+let fsetp = (a, b) => {
 	b = b == null ? 0 : b;
 	sons[a].currentTime = b
-},
+};
 
 // voir si pas play
-fdispo = (a) => { return sons[a].ended || sons[a].paused },</code></pre>
+let fdispo = (a) => { return sons[a].ended || sons[a].paused };</code></pre>
